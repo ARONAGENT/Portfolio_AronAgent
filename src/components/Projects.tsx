@@ -15,7 +15,7 @@ const featured = [
   {
     num: "001", label: "Full Stack · AI · Backend",
     title: "AirBnb-Style Hotel Booking Platform",
-    description: "Enterprise hotel management handling 10,000+ hotels with dynamic pricing. JWT auth, RBAC, Stripe + webhooks, HotelMinPrice strategy for sub-15ms search across 900K+ records, Redis sub-2ms responses, AI chatbot via RAG + pgvector cosine similarity, XP gamification with leaderboards, WebSocket + STOMP communities.",
+    description: "Enterprise hotel management handling 100+ hotels with dynamic pricing. JWT auth, RBAC, Stripe + webhooks, HotelMinPrice strategy for sub-15ms search across 9K+ records, Redis sub-2ms responses, AI chatbot via RAG + pgvector cosine similarity, XP gamification with leaderboards and communities.",
     tags: ["Spring Boot","PostgreSQL","Redis","Stripe","Spring AI","pgvector","Docker","JWT"],
     github: "https://github.com/ARONAGENT/AirBnb_App_SpringBoot",
     accent: "#BC6C25",

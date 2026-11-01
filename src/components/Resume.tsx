@@ -10,8 +10,8 @@ const CREAM      = "#FEFAE0";
 const BORDER     = "rgba(96,108,56,0.18)";
 
 const DRIVE_SHARE_URL = "https://drive.google.com/file/d/1c6y1VVkVidZXCvMphwbAzawxiaYed3ks/view?usp=sharing";
-const RESUME_FILENAME = "Rohan_Uke_Resume_October_2026.pdf";
-const LAST_UPDATED    = "October 2026";
+const RESUME_FILENAME = "Rohan_Uke_Resume_November_2026.pdf";
+const LAST_UPDATED    = "November 2026";
 
 const toEmbedUrl = (url: string) => {
   const m = url.match(/\/file\/d\/([^/?]+)/);

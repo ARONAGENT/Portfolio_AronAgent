@@ -106,7 +106,7 @@ export default function Hero() {
               </div>
 
               <div style={{ display: "flex", flexWrap: "wrap" as const, gap: 7, marginBottom: 18 }}>
-                {["10+ Projects","Java & Spring Boot","AI Integration","Open Source"].map(t => (
+                {["10+ Projects","Java & Spring Boot",,"Python & Data Science","AI Integration","Open Source"].map(t => (
                   <span key={t} style={{ fontFamily: "'Space Grotesk',sans-serif", fontWeight: 600, fontSize: 11, letterSpacing: "0.06em", color: "#606C38", padding: "5px 13px", borderRadius: 99, border: "1.5px solid rgba(96,108,56,0.3)", background: "rgba(96,108,56,0.07)" }}>{t}</span>
                 ))}
               </div>

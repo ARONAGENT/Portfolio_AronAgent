@@ -19,7 +19,7 @@ const featured = [
     tags: ["Spring Boot","PostgreSQL","Redis","Stripe","Spring AI","pgvector","Docker","JWT"],
     github: "https://github.com/ARONAGENT/AirBnb_App_SpringBoot",
     accent: "#BC6C25",
-    stat: { label: "Hotels Managed", value: "10K+" },
+    stat: { label: "Hotels Managed", value: "100+" },
     stat2: { label: "Search Speed", value: "<15ms" },
   },
   {

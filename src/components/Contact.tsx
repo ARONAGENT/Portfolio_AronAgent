@@ -18,6 +18,11 @@ const contacts = [
   { icon: ExternalLink, label: "LeetCode", sub: "leetcode.com/u/Aron20kk",     href: "https://leetcode.com/u/Aron20kk/",  accent: "#E8943A", desc: "Competitive coding" },
 ];
 
+const workModes = [
+  { label: "Work From Home",   value: "Amravati, Maharashtra · Anywhere (Remote)", dot: true },
+  { label: "Work From Office", value: "Pune / Nagpur",                        dot: false },
+];
+
 const styles = `
   @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=Space+Grotesk:wght@400;500;700&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap');
 
@@ -369,30 +374,34 @@ const Contact = () => {
               </motion.a>
             ))}
 
-            {/* Location pill — enhanced */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }} transition={{ delay: 0.65, duration: 0.5 }}
-              style={{
-                marginTop: "6px",
-                display: "inline-flex", alignItems: "center", gap: "10px",
-                padding: "11px 18px",
-                background: "#fff",
-                border: `1.5px solid rgba(96,108,56,0.18)`,
-                borderRadius: "99px",
-                alignSelf: "flex-start",
-                boxShadow: "0 2px 12px rgba(0,0,0,0.06)",
-              }}
-            >
-              <div style={{ position: "relative", width: 8, height: 8, flexShrink: 0 }}>
-                <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#4CAF50", display: "block" }} />
-                <span className="pulse-dot" style={{ position: "absolute", inset: 0, width: "8px", height: "8px", borderRadius: "50%", background: "#4CAF50" }} />
-              </div>
-              <MapPin size={12} color={OLIVE_SOFT} />
-              <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "11px", color: OLIVE_MID, letterSpacing: "0.05em" }}>
-                Amravati, Maharashtra · Open to Remote
-              </span>
-            </motion.div>
+            {/* Work preference pills */}
+            {workModes.map(({ label, value, dot }, i) => (
+              <motion.div
+                key={label}
+                initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }} transition={{ delay: 0.65 + i * 0.1, duration: 0.5 }}
+                style={{
+                  marginTop: i === 0 ? "6px" : 0,
+                  display: "inline-flex", alignItems: "center", gap: "10px",
+                  padding: "11px 18px", background: "#fff",
+                  border: "1.5px solid rgba(96,108,56,0.18)", borderRadius: "99px",
+                  alignSelf: "flex-start", boxShadow: "0 2px 12px rgba(0,0,0,0.06)",
+                }}
+              >
+                {dot ? (
+                  <div style={{ position: "relative", width: 8, height: 8, flexShrink: 0 }}>
+                    <span style={{ width: 8, height: 8, borderRadius: "50%", background: "#4CAF50", display: "block" }} />
+                    <span className="pulse-dot" style={{ position: "absolute", inset: 0, width: 8, height: 8, borderRadius: "50%", background: "#4CAF50" }} />
+                  </div>
+                ) : (
+                  <MapPin size={12} color={OLIVE_SOFT} />
+                )}
+                <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "11px", color: OLIVE_MID, letterSpacing: "0.05em" }}>
+                  <strong style={{ color: AMBER, textTransform: "uppercase", fontSize: "10px", letterSpacing: "0.12em" }}>{label}</strong>
+                  {" · "}{value}
+                </span>
+              </motion.div>
+            ))}
 
             {/* Response time badge */}
             <div style={{

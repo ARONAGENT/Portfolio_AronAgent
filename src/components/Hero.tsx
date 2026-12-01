@@ -116,7 +116,7 @@ export default function Hero() {
                   <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "7px 15px", borderRadius: 99, border: "1.5px solid rgba(188,108,37,0.28)", background: "rgba(188,108,37,0.07)" }}>
                     <Eye size={14} color="#BC6C25" />
                     <span style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 13, color: "#3d4a22" }}>
-                      <strong style={{ color: "#BC6C25" }}>{views.toLocaleString()}+</strong> portfolio views
+                      <strong style={{ color: "#BC6C25" }}>1k+</strong> portfolio views
                     </span>
                     <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#606C38", display: "inline-block", animation: "pulse 1.5s infinite" }} />
                   </div>
@@ -168,7 +168,7 @@ export default function Hero() {
 
               {/* Stats */}
               <div style={{ display: "flex", gap: 8 }}>
-                {[{ n: "10+", l: "Projects" }, { n: typeof views === "number" ? `${(views/1000).toFixed(1)}k` : "—", l: "Views" }].map(({ n, l }) => (
+                {[{ n: "10+", l: "Projects" }, { n: typeof views === "number" ? `1k` : "—", l: "Views" }].map(({ n, l }) => (
                   <div key={l} style={{ background: "#fff", border: "1.5px solid rgba(96,108,56,0.18)", borderRadius: 10, padding: "10px 16px", textAlign: "center" as const, minWidth: 70 }}>
                     <span style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 20, color: "#283618", letterSpacing: "-0.03em", display: "block", lineHeight: 1, marginBottom: 3 }}>{n}</span>
                     <span style={{ fontFamily: "'Space Grotesk',sans-serif", fontWeight: 600, fontSize: 9, color: "#888670", letterSpacing: "0.08em", textTransform: "uppercase" as const }}>{l}</span>
@@ -178,7 +178,7 @@ export default function Hero() {
 
               {/* Pills */}
               <div style={{ display: "flex", gap: 6, flexWrap: "wrap" as const, justifyContent: "center", maxWidth: 280 }}>
-                {["Java","Docker","AWS","LangChain"].map(s => (
+                {["Java","Python","SQL","NoSQL"].map(s => (
                   <span key={s} style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: 10, color: "#606C38", letterSpacing: "0.06em", padding: "4px 11px", border: "1.5px solid rgba(96,108,56,0.28)", borderRadius: 99, background: "rgba(96,108,56,0.07)" }}>{s}</span>
                 ))}
               </div>

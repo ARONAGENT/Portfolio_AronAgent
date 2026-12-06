@@ -76,6 +76,17 @@ const ALL_BLOGS = [
     accent: "#E05C4B",
     accentDim: "rgba(224,92,75,0.12)",
   },
+   {
+  slug: "async-programming",
+  num: "07",
+  label: "Concurrency",
+  title: "Mastering Asynchronous Programming in Java",
+  teaser: "Threads, virtual threads in Java 21, Executor Framework, CompletableFuture, @Scheduled, @Async and Tomcat's threading model.",
+  tags: ["Java", "Concurrency", "CompletableFuture", "Spring Boot"],
+  readTime: "16 min",
+  accent: "#4FB3A9",
+  accentDim: "rgba(79,179,169,0.12)",
+ },
 ];
 
 const styles = `

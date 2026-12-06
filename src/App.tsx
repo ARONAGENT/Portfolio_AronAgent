@@ -9,6 +9,7 @@ import KafkaBlog from "./pages/blogs/KafkaBlog.tsx";
 import CachingBlog from "./pages/blogs/CachingBlog.tsx";
 import SpringAiBlog from "./pages/blogs/SpringAiBlog.tsx";
 import SpringSecurityBlog from "./pages/blogs/SpringSecurityBlog.tsx";
+import AsyncProgrammingBlog from "./pages/blogs/AsyncProgrammingBlog.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/blogs/caching" element={<CachingBlog />} />
           <Route path="/blogs/spring-ai" element={<SpringAiBlog />} />
           <Route path="/blogs/spring-security" element={<SpringSecurityBlog />} />
+          <Route path="/blogs/async-programming" element={<AsyncProgrammingBlog />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
